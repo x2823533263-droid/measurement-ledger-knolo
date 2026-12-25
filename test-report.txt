@@ -1,0 +1,29 @@
+✔ exact unit normalization and separated bounds (2.019045ms)
+✔ reverse direction (0.162771ms)
+✔ touching intervals (0.274035ms)
+✔ nominal ranking is not interval ranking (0.141399ms)
+✔ overlapping or identical zero bounds are indeterminate (0.24403ms)
+✔ negative values and fractional units (0.139166ms)
+✔ incompatible dimension (0.140778ms)
+✔ unknown unit (0.120308ms)
+✔ context mismatch (0.099147ms)
+✔ measurand mismatch (0.294665ms)
+✔ missing context (0.127388ms)
+✔ undefined uncertainty (0.125997ms)
+✔ statistical uncertainty (0.053629ms)
+✔ negative bound (0.048301ms)
+✔ number instead of decimal string (0.039298ms)
+✔ scientific notation (0.049804ms)
+✔ nonfinite (0.035262ms)
+✔ leading whitespace (0.027811ms)
+✔ too many decimals (0.026529ms)
+✔ oversized integer (0.024776ms)
+✔ exact symmetric ordering over 1000 integer interval cases (13.683544ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 160.499269

@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "ML-DIMENSION-01": {
+      "objectId": "sha256-689abd4f47ba40cba8dfe9c306100335aa0b6e8ca592cb17474201c2f427b7b1",
+      "source": "rules/dimension/SKILL.md",
+      "bodySha256": "17e68e3de6d71fff031ff54a8e836851ddfde0013b4dbb8dea8260a55e25e309"
+    },
+    "ML-CONTEXT-02": {
+      "objectId": "sha256-e6a2af1344f1e05c1082ee7269458410ec642f6188bf240fea34a986c35a8691",
+      "source": "rules/context/SKILL.md",
+      "bodySha256": "8bf9bc47c68a702520329f49a8dcd730c03ef2520b44580cf4c6fd9904ac9f81"
+    },
+    "ML-INTERVAL-03": {
+      "objectId": "sha256-3ec31f10238c62a9083e4ec80be218e3c35f7007c3275f62923e000567c3d65e",
+      "source": "rules/interval/SKILL.md",
+      "bodySha256": "49e294c3652f567140c3a35bb1a3d5766b00c679094ea950ef379d1a231f03ca"
+    }
+  },
+  "negativeControls": {
+    "wrongRule": "rejected",
+    "tamperedImageVerify": "rejected",
+    "tamperedImageCite": "rejected"
+  }
+}

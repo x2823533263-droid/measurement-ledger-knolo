@@ -1,0 +1,18 @@
+{
+  "decision": "a-above-b",
+  "a": {
+    "unit": "Pa",
+    "value": "2300",
+    "bound": "50",
+    "low": "2250",
+    "high": "2350"
+  },
+  "b": {
+    "unit": "Pa",
+    "value": "2200",
+    "bound": "20",
+    "low": "2180",
+    "high": "2220"
+  },
+  "rule": "ML-INTERVAL-03"
+}
